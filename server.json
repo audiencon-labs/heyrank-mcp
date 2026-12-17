@@ -3,8 +3,12 @@
   "name": "app.heyrank/heyrank",
   "title": "HeyRank",
   "description": "SEO agent for your site: Search Console queries and pages, fix lists and content calendar via MCP.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://www.heyrank.app/mcp",
+  "repository": {
+    "url": "https://github.com/audiencon-labs/heyrank-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://www.heyrank.app/brand/heyrank-icon.png",
