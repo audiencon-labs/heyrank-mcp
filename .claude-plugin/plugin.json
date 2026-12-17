@@ -1,0 +1,21 @@
+{
+  "name": "heyrank",
+  "version": "1.1.0",
+  "description": "AI SEO agent: Google Search Console queries and pages, page-level fixes, rank tracking and a content calendar.",
+  "author": {
+    "name": "HeyRank",
+    "email": "press@heyrank.app",
+    "url": "https://www.heyrank.app"
+  },
+  "homepage": "https://www.heyrank.app/mcp",
+  "repository": "https://github.com/badaoui220/heyrank-mcp",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "google-search-console",
+    "rank-tracking",
+    "content",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

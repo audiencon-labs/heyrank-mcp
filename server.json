@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.heyrank/heyrank",
+  "title": "HeyRank",
+  "description": "SEO agent for your site: Search Console queries and pages, fix lists and content calendar via MCP.",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.heyrank.app/mcp",
+  "icons": [
+    {
+      "src": "https://www.heyrank.app/brand/heyrank-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.heyrank.app/api/mcp"
+    }
+  ]
+}

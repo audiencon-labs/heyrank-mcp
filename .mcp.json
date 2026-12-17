@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "heyrank": {
+      "type": "http",
+      "url": "https://www.heyrank.app/api/mcp"
+    }
+  }
+}
